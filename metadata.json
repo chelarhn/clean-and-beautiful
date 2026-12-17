@@ -1,0 +1,6 @@
+{
+  "name": "Clean & Beautiful Store",
+  "description": "Botanical hand soap, sanitizer, body wash, and skincare essentials in Algeria with Cash on Delivery (عند التوصيل).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

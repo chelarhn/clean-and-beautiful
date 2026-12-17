@@ -1,0 +1,2868 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =====================================================================
+       [EDIT SEO] عنوان الصفحة، الوصف، ووسوم المشاركة الاجتماعية
+       ===================================================================== -->
+  <title>Clean &amp; Beautiful — متجر العناية بالبشرة والنظافة اليومية | الجزائر</title>
+  <meta name="description" content="تسوّقوا غسول اليدين النباتي الأصلي، المعقم المرطب، جل الاستحمام الحريري ومنتجات العناية بالبشرة في جميع ولايات الجزائر. توصيل سريع إلى 58 ولاية والدفع عند التوصيل." />
+  <meta property="og:title" content="Clean &amp; Beautiful — متجر العناية بالبشرة والنظافة اليومية" />
+  <meta property="og:description" content="منتجات أصلية للعناية اليومية والبشرة مع توصيل سريع إلى 58 ولاية في الجزائر والدفع عند التوصيل." />
+  <meta property="og:type" content="website" />
+  <!-- [EDIT OG IMAGE] استبدل الرابط بصورة موقعك المباشرة عند النشر -->
+  <meta property="og:image" content="./src/assets/images/hero_cle_beau_collection_1797469337764.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts: Baloo Bhaijaan 2 (خط ناعم ومرح للعناوين والأزرار) + Vazirmatn (خط عصري ناعم ومقروء للنصوص) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       [EDIT DESIGN TOKENS] لوحة الألوان المتناسقة مع شعار كلين آند بيوتيفول
+       ===================================================================== */
+    :root {
+      --bg-canvas: #f1f5fa;
+      --bg-surface: #ffffff;
+      --bg-subtle: #e5eff9;
+      --bg-sky-soft: #dff2fe;
+      --bg-products-wall: #e4effa;
+      --ink-primary: #18224b;      /* كحلي ليلي من الشعار */
+      --ink-secondary: #3f4b70;    /* كحلي داكن واضح للنصوص */
+      --ink-muted: #5a6687;
+      --logo-sky: #29b6f6;         /* أزرق خلفية الشعار */
+      --logo-orange: #ff7a00;      /* برتقالي قصاصات الشعار */
+      --logo-marigold: #ffb703;    /* أصفر ذهبي من الشعار */
+      --logo-emerald: #057a55;     /* أخضر حروف الشعار */
+      --accent-blue: #0c78b8;      /* أزرق سماوي عالي التباين */
+      --accent-blue-hover: #095d91;
+      --accent-sky-glow: rgba(41, 182, 246, 0.56);
+      --accent-orange-glow: rgba(255, 183, 3, 0.62);
+      --accent-emerald-glow: rgba(16, 185, 129, 0.54);
+      --accent-green: #057a55;     /* أخضر نباتي من الشعار */
+      --accent-gold: #ff7a00;      /* برتقالي دافئ من الشعار للنجوم */
+      --border-hairline: #d8e4f0;
+      --border-strong: #b8cce2;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --success: #057a55;
+      --success-bg: #ecfdf5;
+      --shadow-sm: 0 4px 14px rgba(24, 34, 75, 0.06);
+      --shadow-md: 0 14px 34px rgba(24, 34, 75, 0.1);
+      --shadow-drawer: 12px 0 40px rgba(24, 34, 75, 0.16);
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --container-max: 1180px;
+      --header-height: 70px;
+      --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-bubbly: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + 18px);
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Vazirmatn', 'Baloo Bhaijaan 2', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    h1, h2, h3, h4,
+    .brand-link,
+    .btn-primary,
+    .btn-secondary,
+    .btn-add,
+    .btn-cta-light,
+    .btn-cta-outline,
+    .cart-trigger,
+    .checkout-btn,
+    .product-price,
+    .faq-summary {
+      font-family: 'Baloo Bhaijaan 2', 'Vazirmatn', sans-serif;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    /* حلقات التركيز للوصول الميسر */
+    :focus-visible {
+      outline: 2px solid var(--accent-blue);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 32px;
+      }
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* =====================================================================
+       1. الشريط العلوي الثابت (Sticky Header)
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: var(--header-height);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    @media (min-width: 860px) {
+      .header-inner {
+        gap: 24px;
+      }
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink-primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 480px) {
+      .brand-link {
+        gap: 10px;
+        font-size: 1.15rem;
+      }
+    }
+
+    .brand-logo-wrap {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+      flex-shrink: 0;
+      background: #29b6f6;
+    }
+
+    .brand-logo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.32);
+      transform-origin: center;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 26px;
+    }
+
+    @media (min-width: 860px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .nav-link {
+      position: relative;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 6px 2px;
+      transition: color 180ms var(--ease-smooth);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 2px;
+      background: var(--accent-blue);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 180ms var(--ease-smooth);
+      border-radius: 2px;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible {
+      color: var(--ink-primary);
+    }
+
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .cart-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 7px 13px;
+      border-radius: 16px;
+      border: 2px solid var(--logo-sky);
+      background: linear-gradient(135deg, #21306b 0%, var(--ink-primary) 100%);
+      color: #ffffff;
+      font-size: 0.875rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(24, 34, 75, 0.34), 0 0 20px var(--accent-sky-glow);
+      transition: background 180ms var(--ease-smooth), border-color 180ms var(--ease-smooth), transform 180ms var(--ease-bubbly), box-shadow 200ms var(--ease-smooth);
+    }
+
+    @media (min-width: 480px) {
+      .cart-trigger {
+        gap: 8px;
+        min-height: 42px;
+        padding: 8px 18px;
+        font-size: 0.925rem;
+      }
+    }
+
+    .cart-trigger:hover {
+      background: linear-gradient(135deg, var(--accent-blue) 0%, var(--ink-primary) 100%);
+      border-color: var(--logo-marigold);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(24, 34, 75, 0.4), 0 0 28px rgba(41, 182, 246, 0.72);
+    }
+
+    .cart-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      padding-inline: 6px;
+      border-radius: 8px;
+      background: var(--logo-marigold);
+      color: var(--ink-primary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      box-shadow: 0 0 10px rgba(255, 183, 3, 0.65);
+    }
+
+    /* زر القائمة المتجاوبة المرحة */
+    .hamburger-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 16px;
+      border: 2px solid var(--logo-sky);
+      background: #d6f0fd;
+      color: var(--ink-primary);
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(24, 34, 75, 0.16), 0 0 16px rgba(41, 182, 246, 0.42);
+      transition: transform 200ms var(--ease-bubbly), background-color 180ms var(--ease-smooth), box-shadow 200ms var(--ease-smooth);
+    }
+
+    .hamburger-btn:hover {
+      background: #bce7fc;
+      transform: scale(1.06);
+      box-shadow: 0 6px 18px rgba(24, 34, 75, 0.22), 0 0 24px rgba(41, 182, 246, 0.62);
+    }
+
+    .hamburger-btn:active {
+      transform: scale(0.94);
+    }
+
+    @media (min-width: 860px) {
+      .hamburger-btn {
+        display: none;
+      }
+    }
+
+    .hamburger-lines {
+      width: 20px;
+      height: 14px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hamburger-lines span {
+      display: block;
+      width: 100%;
+      height: 2.25px;
+      border-radius: 4px;
+      background: var(--ink-primary);
+      transform-origin: center;
+      transition: transform 220ms var(--ease-bubbly), opacity 160ms ease;
+    }
+
+    .hamburger-btn[aria-expanded="true"] .hamburger-lines span:nth-child(1) {
+      transform: translateY(5.8px) rotate(45deg);
+    }
+
+    .hamburger-btn[aria-expanded="true"] .hamburger-lines span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+
+    .hamburger-btn[aria-expanded="true"] .hamburger-lines span:nth-child(3) {
+      transform: translateY(-5.8px) rotate(-45deg);
+    }
+
+    /* لوحة قائمة الجوال المرحة */
+    .mobile-menu {
+      position: fixed;
+      top: calc(var(--header-height) + 10px);
+      left: 16px;
+      right: 16px;
+      z-index: 39;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 24px;
+      box-shadow: var(--shadow-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      opacity: 0;
+      transform: translateY(-10px) scale(0.96);
+      pointer-events: none;
+      transition: opacity 180ms var(--ease-smooth), transform 220ms var(--ease-bubbly);
+    }
+
+    .mobile-menu.is-open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    @media (min-width: 860px) {
+      .mobile-menu {
+        display: none;
+      }
+    }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 46px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--ink-primary);
+      transition: background-color 150ms ease, transform 150ms var(--ease-bubbly);
+    }
+
+    .mobile-nav-link:hover {
+      background: var(--bg-sky-soft);
+      transform: translateX(-3px);
+    }
+
+    /* =====================================================================
+       2. القسم الرئيسي (Hero Section - محاذاة مركزية)
+       ===================================================================== */
+    .hero-section {
+      padding-block: 40px 36px;
+    }
+
+    @media (min-width: 960px) {
+      .hero-section {
+        padding-block: 52px 42px;
+      }
+    }
+
+    .hero-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 28px;
+      max-width: 820px;
+      margin-inline: auto;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-kicker {
+      font-size: 0.925rem;
+      font-weight: 600;
+      color: var(--accent-blue);
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      margin: 0 0 16px;
+      font-size: clamp(2.15rem, 4.3vw, 3.45rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--ink-primary);
+      text-wrap: balance;
+      max-width: 18ch;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 26px;
+      font-size: 1.0625rem;
+      line-height: 1.8;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 12px 30px;
+      border-radius: 16px;
+      border: 2px solid #d95d00;
+      background: linear-gradient(135deg, var(--logo-marigold) 0%, var(--logo-orange) 100%);
+      color: var(--ink-primary);
+      font-size: 1.04rem;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(255, 122, 0, 0.42), 0 0 28px var(--accent-orange-glow), inset 0 1px 0 rgba(255, 255, 255, 0.48);
+      transition: background 180ms var(--ease-smooth), border-color 180ms var(--ease-smooth), transform 180ms var(--ease-bubbly), box-shadow 200ms var(--ease-smooth);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #ffc736 0%, #ff6a00 100%);
+      border-color: #b84a00;
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 12px 32px rgba(255, 122, 0, 0.56), 0 0 40px rgba(255, 183, 3, 0.82), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: 16px;
+      border: 2px solid var(--logo-emerald);
+      background: var(--bg-surface);
+      color: var(--logo-emerald);
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(5, 122, 85, 0.16), 0 0 20px rgba(41, 182, 246, 0.34);
+      transition: border-color 180ms var(--ease-smooth), background-color 180ms var(--ease-smooth), color 180ms var(--ease-smooth), transform 180ms var(--ease-bubbly), box-shadow 200ms var(--ease-smooth);
+    }
+
+    .btn-secondary:hover {
+      border-color: #046244;
+      background: var(--logo-emerald);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(5, 122, 85, 0.42), 0 0 28px var(--accent-emerald-glow);
+    }
+
+    .hero-meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      column-gap: 10px;
+      row-gap: 4px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .hero-meta-line strong {
+      color: var(--accent-green);
+      font-weight: 700;
+    }
+
+    @media (max-width: 519px) {
+      .hero-meta-line strong {
+        flex-basis: 100%;
+      }
+      .hero-meta-dot-first {
+        display: none;
+      }
+    }
+
+    .hero-media-frame {
+      position: relative;
+      width: 100%;
+      max-width: 760px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 16 / 9;
+    }
+
+    .hero-media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* بديل أنيق في حال تعذر تحميل الصورة */
+    .img-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 24px;
+      text-align: center;
+      background: linear-gradient(135deg, #eaf5fc 0%, #f4f8fb 100%);
+      color: var(--ink-secondary);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       3. شريط الثقة والضمانات (Trust Bar)
+       ===================================================================== */
+    .trust-section {
+      padding-bottom: 48px;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 640px) {
+      .trust-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .trust-strip {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        padding: 24px 26px;
+      }
+    }
+
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+    }
+
+    .trust-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: var(--bg-sky-soft);
+      border: 1.5px solid rgba(41, 182, 246, 0.45);
+      color: var(--accent-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(41, 182, 246, 0.2);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-family: 'Baloo Bhaijaan 2', 'Vazirmatn', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.35;
+      margin-bottom: 3px;
+    }
+
+    .trust-item span {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* =====================================================================
+       عناوين الأقسام والتنسيق المركزي العام
+       ===================================================================== */
+    .section {
+      padding-block: 44px;
+    }
+
+    @media (min-width: 960px) {
+      .section {
+        padding-block: 56px;
+      }
+    }
+
+    .section-surface {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    #products.section-surface {
+      background: linear-gradient(180deg, var(--bg-products-wall) 0%, #eef5fc 100%);
+      border-top: 1px solid #d1e0ef;
+      border-bottom: 1px solid #d1e0ef;
+    }
+
+    #faq.section {
+      padding-bottom: 24px;
+    }
+
+    #contact.section {
+      padding-top: 4px;
+      padding-bottom: 48px;
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      margin-inline: auto;
+      margin-bottom: 38px;
+      max-width: 62ch;
+    }
+
+    .section-kicker {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--accent-blue);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--ink-primary);
+      text-wrap: balance;
+    }
+
+    .section-lead {
+      margin: 0;
+      font-size: 1.02rem;
+      color: var(--ink-secondary);
+      line-height: 1.75;
+    }
+
+    /* =====================================================================
+       4. شبكة المنتجات المميزة (6 منتجات)
+       ===================================================================== */
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+      }
+    }
+
+    .product-card {
+      background: var(--bg-surface);
+      border: 1px solid #c2d6eb;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 28px rgba(24, 34, 75, 0.09);
+      transition: transform 200ms var(--ease-smooth), box-shadow 200ms var(--ease-smooth), border-color 200ms var(--ease-smooth);
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(24, 34, 75, 0.14);
+      border-color: var(--accent-blue);
+    }
+
+    .product-media {
+      aspect-ratio: 4 / 3;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid #dce8f4;
+      overflow: hidden;
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 320ms var(--ease-smooth);
+    }
+
+    .product-card:hover .product-media img {
+      transform: scale(1.03);
+    }
+
+    .product-body {
+      padding: 22px 20px;
+      background: var(--bg-surface);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      flex: 1;
+    }
+
+    .product-meta {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .product-title {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink-primary);
+    }
+
+    .product-desc {
+      margin: 0 0 18px;
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+      flex: 1;
+    }
+
+    .product-footer {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .product-price {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--ink-primary);
+      white-space: nowrap;
+    }
+
+    .btn-add {
+      min-height: 42px;
+      padding: 8px 18px;
+      border-radius: 14px;
+      border: 2px solid var(--logo-sky);
+      background: linear-gradient(135deg, #22326e 0%, var(--ink-primary) 100%);
+      color: #ffffff;
+      font-size: 0.925rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(24, 34, 75, 0.34), 0 0 20px rgba(41, 182, 246, 0.5);
+      transition: background 180ms var(--ease-smooth), border-color 180ms var(--ease-smooth), transform 180ms var(--ease-bubbly), box-shadow 200ms var(--ease-smooth);
+    }
+
+    .btn-add:hover {
+      background: linear-gradient(135deg, var(--accent-blue) 0%, #14366e 100%);
+      border-color: #7dd3fc;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(12, 120, 184, 0.48), 0 0 30px rgba(41, 182, 246, 0.76);
+    }
+
+    .btn-add:active {
+      transform: scale(0.97);
+    }
+
+    /* =====================================================================
+       5. لماذا تختارنا (3 بطاقات فوائد باللغة العربية في المنتصف)
+       ===================================================================== */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    .benefit-card {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .benefit-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: var(--bg-sky-soft);
+      border: 1.5px solid rgba(41, 182, 246, 0.45);
+      color: var(--accent-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 16px rgba(41, 182, 246, 0.2);
+    }
+
+    .benefit-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.45;
+    }
+
+    .benefit-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: var(--ink-secondary);
+    }
+
+    /* =====================================================================
+       6. آراء العملاء (3 بطاقات شهادات عملاء)
+       ===================================================================== */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+
+    .review-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      justify-content: space-between;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-stars {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: var(--accent-gold);
+    }
+
+    .review-quote {
+      margin: 12px 0 0;
+      font-size: 0.96rem;
+      line-height: 1.75;
+      color: var(--ink-primary);
+    }
+
+    .review-author {
+      width: 100%;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-hairline);
+      text-align: center;
+    }
+
+    .review-author strong {
+      display: block;
+      font-family: 'Baloo Bhaijaan 2', 'Vazirmatn', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .review-author span {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* =====================================================================
+       7. الأسئلة الشائعة (<details> Accordions)
+       ===================================================================== */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 820px;
+      margin-inline: auto;
+    }
+
+    .faq-item {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      transition: border-color 180ms var(--ease-smooth), background-color 180ms var(--ease-smooth);
+    }
+
+    .faq-item[open] {
+      background: var(--bg-surface);
+      border-color: var(--accent-blue);
+    }
+
+    .faq-summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 18px 22px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      cursor: pointer;
+      user-select: none;
+      text-align: center;
+    }
+
+    .faq-summary span {
+      flex: 1;
+      text-align: center;
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      color: var(--accent-blue);
+      flex-shrink: 0;
+      transition: transform 200ms var(--ease-smooth);
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 24px 20px;
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: var(--ink-secondary);
+      text-align: center;
+    }
+
+    .faq-answer p {
+      margin: 0;
+    }
+
+    /* =====================================================================
+       8. شريط الدعوة النهائي + نموذج التواصل
+       ===================================================================== */
+    .cta-contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      background: var(--ink-primary);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 32px 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (min-width: 860px) {
+      .cta-contact-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 44px;
+        padding: 48px;
+        align-items: center;
+      }
+    }
+
+    .cta-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .cta-copy h2 {
+      margin: 0 0 12px;
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+
+    .cta-copy p {
+      margin: 0 0 24px;
+      color: #d6e2f0;
+      font-size: 1.02rem;
+      line-height: 1.75;
+      max-width: 46ch;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .btn-cta-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 26px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--logo-marigold) 0%, var(--logo-orange) 100%);
+      color: var(--ink-primary);
+      font-weight: 800;
+      font-size: 1.02rem;
+      text-decoration: none;
+      border: 2px solid #ffe082;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 8px 26px rgba(255, 122, 0, 0.48), 0 0 30px rgba(255, 183, 3, 0.65);
+      transition: transform 180ms var(--ease-bubbly), background 180ms var(--ease-smooth), box-shadow 200ms var(--ease-smooth);
+    }
+
+    .btn-cta-light:hover {
+      background: linear-gradient(135deg, #ffc93c 0%, #ff881a 100%);
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 12px 34px rgba(255, 122, 0, 0.64), 0 0 42px rgba(255, 183, 3, 0.85);
+    }
+
+    .btn-cta-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 22px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #068f63 0%, var(--logo-emerald) 100%);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      border: 2px solid #34d399;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 8px 22px rgba(5, 122, 85, 0.45), 0 0 24px rgba(52, 211, 153, 0.46);
+      transition: background 180ms var(--ease-smooth), border-color 180ms var(--ease-smooth), transform 180ms var(--ease-bubbly), box-shadow 200ms var(--ease-smooth);
+    }
+
+    .btn-cta-outline:hover {
+      background: linear-gradient(135deg, #07a371 0%, #057a55 100%);
+      border-color: #6ee7b7;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(5, 122, 85, 0.6), 0 0 34px rgba(52, 211, 153, 0.68);
+    }
+
+    /* بطاقة التواصل داخل القسم الأخير */
+    .contact-card {
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      border-radius: var(--radius-md);
+      padding: 26px 24px;
+    }
+
+    .contact-card h3 {
+      margin: 0 0 4px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .contact-card-sub {
+      margin: 0 0 18px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 520px) {
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      text-align: center;
+    }
+
+    .field-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .field-input,
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-size: 0.92rem;
+      text-align: center;
+      transition: border-color 160ms ease, background-color 160ms ease;
+    }
+
+    .field-input:focus,
+    .field-select:focus,
+    .field-textarea:focus {
+      outline: none;
+      border-color: var(--accent-blue);
+      background: #ffffff;
+    }
+
+    .field-input[aria-invalid="true"],
+    .field-select[aria-invalid="true"],
+    .field-textarea[aria-invalid="true"] {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+    }
+
+    .field-error {
+      font-size: 0.8rem;
+      color: var(--danger);
+      font-weight: 500;
+      min-height: 18px;
+      text-align: center;
+    }
+
+    .form-status {
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: center;
+      display: none;
+    }
+
+    .form-status.is-success {
+      display: block;
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid #a7f3d0;
+    }
+
+    .form-status.is-error {
+      display: block;
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+    }
+
+    /* =====================================================================
+       التذييل (Footer)
+       ===================================================================== */
+    .site-footer {
+      padding-block: 44px 32px;
+      border-top: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+        gap: 40px;
+      }
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer-brand p {
+      margin: 12px 0 0;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      max-width: 36ch;
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer-col h4 {
+      margin: 0 0 12px;
+      font-size: 0.975rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    .footer-links a,
+    .footer-policy-btn {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      background: none;
+      border: none;
+      padding: 4px 8px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-align: center;
+      transition: color 160ms ease, box-shadow 180ms ease;
+    }
+
+    .footer-links a:hover,
+    .footer-policy-btn:hover {
+      color: var(--accent-blue);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    /* =====================================================================
+       درج السلة المنزلق (Slide-out Cart Drawer - ينزلق من اليسار في RTL)
+       ===================================================================== */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(24, 34, 75, 0.42);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms var(--ease-smooth);
+    }
+
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      z-index: 61;
+      width: 100%;
+      max-width: 420px;
+      background: var(--bg-surface);
+      box-shadow: var(--shadow-drawer);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(-100%);
+      transition: transform 240ms var(--ease-smooth);
+    }
+
+    .cart-drawer.is-open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .drawer-header h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .icon-close-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 2px 10px rgba(20, 122, 184, 0.12);
+      transition: background-color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .icon-close-btn:hover {
+      background: var(--bg-sky-soft);
+      box-shadow: 0 4px 14px rgba(20, 122, 184, 0.24);
+    }
+
+    .drawer-shipping-bar {
+      padding: 10px 20px;
+      background: var(--bg-sky-soft);
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      text-align: center;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .cart-empty {
+      margin: auto 0;
+      text-align: center;
+      padding: 32px 16px;
+      color: var(--ink-muted);
+    }
+
+    .cart-empty p {
+      margin: 0 0 16px;
+      font-size: 0.96rem;
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .cart-item-img {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      object-fit: cover;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .cart-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .cart-item-name {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .cart-remove-btn {
+      background: none;
+      border: none;
+      color: var(--ink-muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 8px;
+    }
+
+    .cart-remove-btn:hover {
+      color: var(--danger);
+      background: var(--danger-bg);
+    }
+
+    .cart-item-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .qty-stepper {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .qty-btn {
+      width: 32px;
+      height: 32px;
+      border: none;
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 150ms ease;
+    }
+
+    .qty-btn:hover {
+      background: var(--bg-sky-soft);
+    }
+
+    .qty-val {
+      min-width: 28px;
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .drawer-footer {
+      padding: 16px 20px 20px;
+      border-top: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    .summary-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      padding-top: 8px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .checkout-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #068f63 0%, var(--logo-emerald) 100%);
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid #34d399;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(5, 122, 85, 0.45), 0 0 26px var(--accent-emerald-glow);
+      transition: background 180ms ease, border-color 180ms ease, transform 180ms var(--ease-bubbly), box-shadow 200ms var(--ease-smooth);
+    }
+
+    .checkout-btn:hover {
+      background: linear-gradient(135deg, var(--logo-emerald) 0%, #04593e 100%);
+      border-color: #6ee7b7;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(5, 122, 85, 0.58), 0 0 36px rgba(52, 211, 153, 0.72);
+    }
+
+    .checkout-btn.is-disabled {
+      opacity: 0.5;
+      pointer-events: none;
+      box-shadow: none;
+    }
+
+    .cod-note {
+      margin: 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    /* =====================================================================
+       نافذة السياسات (<dialog>)
+       ===================================================================== */
+    dialog.policy-dialog {
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 0;
+      width: min(560px, calc(100vw - 32px));
+      box-shadow: var(--shadow-md);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+    }
+
+    dialog.policy-dialog::backdrop {
+      background: rgba(24, 34, 75, 0.45);
+    }
+
+    .policy-dialog-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .policy-dialog-header h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .policy-dialog-body {
+      padding: 20px 22px 24px;
+      font-size: 0.95rem;
+      color: var(--ink-secondary);
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- =====================================================================
+       1. الشريط العلوي الثابت
+       ===================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- [EDIT BRAND & LOGO] عدّل مسار الشعار واسم المتجر هنا عند الحاجة -->
+      <a href="#top" class="brand-link">
+        <span class="brand-logo-wrap">
+          <img
+            src="./assets/aistudio/Yellow_Orange_Scrapbook_Store_Logo_9e4346ec.png"
+            alt="شعار متجر كلين آند بيوتيفول"
+            class="brand-logo"
+            width="40"
+            height="40"
+            referrerpolicy="no-referrer"
+          />
+        </span>
+        <span><span dir="ltr">Clean &amp; Beautiful</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="#products" class="nav-link">المنتجات</a>
+        <a href="#why-us" class="nav-link">المميزات</a>
+        <a href="#reviews" class="nav-link">آراء العملاء</a>
+        <a href="#faq" class="nav-link">الأسئلة الشائعة</a>
+        <a href="#contact" class="nav-link">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cart-trigger"
+          id="openCartBtn"
+          aria-label="فتح سلة التسوق"
+          aria-controls="cartDrawer"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>السلة</span>
+          <span class="cart-count tabular" id="headerCartCount">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="hamburgerBtn"
+          aria-label="فتح أو إغلاق قائمة التنقل"
+          aria-controls="mobileMenu"
+          aria-expanded="false"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- قائمة الجوال المتجاوبة المرحة -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="قائمة الجوال" aria-hidden="true">
+    <a href="#products" class="mobile-nav-link">المنتجات <span aria-hidden="true">←</span></a>
+    <a href="#why-us" class="mobile-nav-link">لماذا تختارنا <span aria-hidden="true">←</span></a>
+    <a href="#reviews" class="mobile-nav-link">آراء العملاء <span aria-hidden="true">←</span></a>
+    <a href="#faq" class="mobile-nav-link">الأسئلة الشائعة <span aria-hidden="true">←</span></a>
+    <a href="#contact" class="mobile-nav-link">تواصل معنا <span aria-hidden="true">←</span></a>
+  </nav>
+
+  <main>
+    <!-- ===================================================================
+         2. القسم الرئيسي (Hero Section)
+         =================================================================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-stack">
+          <div class="hero-content">
+            <!-- [EDIT HERO COPY] عدّل العنوان الفرعي والرئيسي والوصف هنا -->
+            <div class="hero-kicker"><span dir="ltr">Clean &amp; Beautiful</span> — العناية اليومية بالبشرة والنظافة في الجزائر</div>
+            <h1 class="hero-title">عناية يومية نقية، تصلكِ إلى باب منزلكِ</h1>
+            <p class="hero-subtitle">
+              اكتشفوا غسول اليدين النباتي اللطيف، المعقم المرطب، جل الاستحمام المغذي، ومنتجات العناية بالبشرة المصممة لانتعاش يومي في جميع ولايات الجزائر الـ 58.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn-primary" id="heroGiftCta">
+                <span>احصل على هديتك</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </a>
+              <a href="#contact" class="btn-secondary">اطلب عبر واتساب أو الرسائل</a>
+            </div>
+            <div class="hero-meta-line">
+              <strong>الدفع عند الاستلام (عند التوصيل)</strong>
+              <span class="hero-meta-dot-first" aria-hidden="true">·</span>
+              <span>توصيل سريع إلى 58 ولاية (450 دج)</span>
+              <span aria-hidden="true">·</span>
+              <span>منتجات أصلية 100%</span>
+            </div>
+          </div>
+
+          <div class="hero-media-frame">
+            <!-- [SWAP IMAGE] استبدل مسار صورة العرض الرئيسية بصورتك الحقيقية -->
+            <img
+              src="./src/assets/images/hero_cle_beau_collection_1797469337764.jpg"
+              alt="مجموعة Clean & Beautiful للعناية بالبشرة والنظافة اليومية على حجر طبيعي"
+              referrerpolicy="no-referrer"
+              onerror="this.outerHTML='<div class=\'img-fallback\'>مجموعة Clean &amp; Beautiful المميزة</div>'"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. شريط الضمانات والثقة (Trust Bar)
+         =================================================================== -->
+    <section class="trust-section" aria-label="ضمانات المتجر">
+      <div class="container">
+        <div class="trust-strip">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <div>
+              <!-- [EDIT SHIPPING FEE] -->
+              <strong>توصيل إلى 58 ولاية</strong>
+              <span>توصيل سريع بسعر موحد 450 دج</span>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1 4 1 10 7 10"></polyline>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>استبدال سهل خلال 7 أيام</strong>
+              <span>استرجاع مريح للمنتجات المختومة</span>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+            </div>
+            <div>
+              <strong>الدفع عند التوصيل</strong>
+              <span>ادفع نقداً فقط عند استلام طلبك</span>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <div>
+              <strong>منتجات أصلية 100%</strong>
+              <span>تركيبات أصلية مغلفة ومكونات آمنة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. شبكة المنتجات المميزة (6 منتجات)
+         =================================================================== -->
+    <section class="section section-surface" id="products">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">مختارات العناية اليومية</div>
+          <h2 class="section-title">مجموعة النظافة والعناية بالبشرة المميزة</h2>
+          <p class="section-lead">
+            أضف منتجاتك المفضلة إلى السلة وأرسل طلبك مباشرة عبر واتساب بنقرة واحدة. الدفع دائماً عند التوصيل.
+          </p>
+        </div>
+
+        <!-- يتم عرض البطاقات تلقائياً من مصفوفة PRODUCTS في الأسفل لسهولة تعديل الأسعار والصور -->
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. لماذا تختارنا (3 بطاقات فوائد باللغة العربية)
+         =================================================================== -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">لماذا تختار <span dir="ltr">Clean &amp; Beautiful</span></div>
+          <h2 class="section-title">عناية موثوقة في كل بيت جزائري</h2>
+          <p class="section-lead">
+            صُممت منتجاتنا لأمان البشرة، شفافية المكونات، وخدمة توصيل مريحة مع الدفع عند الاستلام.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9z"></path>
+                <path d="M12 22c-4.97 0-9-4.03-9-9 4.97 0 9 4.03 9 9z"></path>
+                <path d="M12 13V3"></path>
+                <path d="M12 3c2.5 2 3.5 4.5 3.5 7"></path>
+                <path d="M12 3c-2.5 2-3.5 4.5-3.5 7"></path>
+              </svg>
+            </div>
+            <h3>منتجات أصلية 100% وآمنة للبشرة</h3>
+            <p>
+              تركيبات مختارة بعناية بمكونات لطيفة وخالية من المواد القاسية، مناسبة للاستخدام اليومي لجميع أفراد العائلة مع ضمان الأصالة والجودة.
+            </p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>توصيل سريع إلى 58 ولاية</h3>
+            <p>
+              نصل إليك أينما كنت في الجزائر بتغليف محكم يحافظ على سلامة المنتجات، وبسعر توصيل موحد 450 دج لجميع الولايات.
+            </p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>الدفع عند الاستلام بكل راحة</h3>
+            <p>
+              اطلب عبر الواتساب أو الرسائل خلال ثوانٍ دون حاجة لبطاقة بنكية؛ ادفع نقداً فقط عند استلام طلبيتك والتأكد منها عند التوصيل.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. آراء العملاء (3 بطاقات شهادات عملاء)
+         =================================================================== -->
+    <section class="section section-surface" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">آراء عملائنا الموثوقين</div>
+          <h2 class="section-title">تجارب حقيقية من جميع أنحاء الجزائر</h2>
+          <p class="section-lead">
+            انطباعات عملائنا الذين اعتمدوا منتجات <span dir="ltr">Clean &amp; Beautiful</span> في روتينهم اليومي.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- [EDIT REVIEWS] استبدل هذه التقييمات بتعليقات عملائك الحقيقيين -->
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 من 5 نجوم">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">
+                «أغلب أنواع غسول اليدين كانت تسبب لي جفافاً في الشتاء، لكن غسول الزيتون واللويزة يترك يديّ ناعمتين بعد كل استخدام. وصلت طلبيتي إلى حيدرة في اليوم التالي.»
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>أميرة بن علي</strong>
+              <span>الجزائر العاصمة · مجموعة الهدايا وغسول اليدين</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 من 5 نجوم">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">
+                «طلبت بخاخ المعقم وجل الاستحمام عبر واتساب في أقل من دقيقتين. الدفع عند التوصيل كان مريحاً جداً والتغليف كان أنيقاً ومحكماً.»
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>ياسين خليفي</strong>
+              <span>وهران · جل الاستحمام وبخاخ المعقم</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 من 5 نجوم">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">
+                «سيروم فيتامين سي وكريم السيراميد يمتصهما الجلد بسرعة دون أي أثر دهني. لاحظت إشراقة واضحة في بشرتي خلال ثلاثة أسابيع، وخدمة العملاء كانت متعاونة جداً.»
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>مريم بوضياف</strong>
+              <span>قسنطينة · سيروم فيتامين سي وكريم الترميم</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. الأسئلة الشائعة (5 أسئلة بنظام القوائم المنسدلة <details>)
+         =================================================================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">الأسئلة الشائعة</div>
+          <h2 class="section-title">كل ما تحتاج معرفته قبل الطلب</h2>
+          <p class="section-lead">
+            إجابات واضحة حول التوصيل عبر الولايات، الدفع عند الاستلام، الاستبدال، وأمان المكونات.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-summary">
+              <span>1. كيف يتم التوصيل عبر الجزائر وما هي تكلفته؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>نوصل إلى جميع الولايات الـ 58 خلال 24 إلى 72 ساعة حسب ولايتك بتكلفة توصيل موحدة تبلغ 450 دج فقط والدفع عند الاستلام.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>2. ما هي سياسة الاسترجاع والاستبدال لديكم؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>يمكنك فحص طردك عند الاستلام. في حال وصول أي منتج تالف أو رغبت في استبدال منتج غير مفتوح وبختمه الأصلي، تواصل معنا خلال 7 أيام لاستبداله مجاناً.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>3. هل منتجات غسول اليدين والمعقم والعناية بالبشرة آمنة للبشرة الحساسة؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>نعم، جميع تركيبات <span dir="ltr">Clean &amp; Beautiful</span> أصلية 100% وخالية من البارابين، ومعززة بمستخلصات نباتية مهدئة مثل الألوفيرا وزيت الزيتون والسيراميد لتنظيف لطيف يحمي حاجز البشرة.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>4. كيف يمكنني الدفع مقابل طلبيتي؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>نعتمد حصرياً على الدفع عند الاستلام (عند التوصيل) بالدينار الجزائري (دج). لا تحتاج إلى بطاقة بنكية أو تحويل مسبق، فقط ادفع نقداً عند استلام الطرد.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>5. كيف أتواصل مع <span dir="ltr">Clean &amp; Beautiful</span> للمساعدة أو طلبات الهدايا الخاصة؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>راسلنا مباشرة على واتساب عبر الرقم ‎+213 542 500 170، أو عبر الرسائل الخاصة في صفحتنا، أو املأ نموذج التواصل أدناه. فريقنا يرد يومياً من الساعة 9:00 صباحاً حتى 20:00 مساءً.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. شريط الدعوة النهائي + نموذج التواصل
+         =================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-contact-grid">
+          <div class="cta-copy">
+            <h2>جاهز لعناية يومية أنقى وأكثر نعومة؟</h2>
+            <p>
+              احصل على مجموعة هدايا <span dir="ltr">Clean &amp; Beautiful</span> أو اختر روتينك اليومي الآن. اطلب في ثوانٍ عبر واتساب وادفع فقط عند التوصيل.
+            </p>
+            <div class="cta-buttons">
+              <button type="button" class="btn-cta-light" id="finalGiftBtn">احصل على هديتك</button>
+              <!-- [EDIT WHATSAPP NUMBER] حدّث رقم الواتساب داخل الرابط عند الحاجة -->
+              <a
+                href="https://wa.me/213542500170?text=Hello%20Clean%20%26%20Beautiful!%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%83%D9%85."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-cta-outline"
+              >
+                واتساب ‎+213 542 500 170
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3>أرسل لنا رسالة مباشرة</h3>
+            <p class="contact-card-sub">هل لديك سؤال حول نوع بشرتك أو طلبات الهدايا؟ اكتب لنا أدناه.</p>
+
+            <form id="contactForm" class="form-grid" novalidate>
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label for="contactName" class="field-label">الاسم الكامل</label>
+                  <input
+                    id="contactName"
+                    name="name"
+                    type="text"
+                    class="field-input"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="field-error" id="contactNameError" role="alert"></span>
+                </div>
+
+                <div class="field-group">
+                  <label for="contactPhone" class="field-label">رقم الهاتف / واتساب</label>
+                  <input
+                    id="contactPhone"
+                    name="phone"
+                    type="tel"
+                    class="field-input"
+                    autocomplete="tel"
+                    dir="ltr"
+                    required
+                  />
+                  <span class="field-error" id="contactPhoneError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="contactWilaya" class="field-label">الولاية</label>
+                <select id="contactWilaya" name="wilaya" class="field-select" required>
+                  <option value="">اختر ولايتك</option>
+                  <option value="16 - الجزائر العاصمة">16 - الجزائر العاصمة</option>
+                  <option value="31 - وهران">31 - وهران</option>
+                  <option value="25 - قسنطينة">25 - قسنطينة</option>
+                  <option value="09 - البليدة">09 - البليدة</option>
+                  <option value="19 - سطيف">19 - سطيف</option>
+                  <option value="23 - عنابة">23 - عنابة</option>
+                  <option value="06 - بجاية">06 - بجاية</option>
+                  <option value="15 - تيزي وزو">15 - تيزي وزو</option>
+                  <option value="13 - تلمسان">13 - تلمسان</option>
+                  <option value="ولاية أخرى (58 ولاية)">ولاية أخرى (جميع الـ 58 ولاية)</option>
+                </select>
+                <span class="field-error" id="contactWilayaError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <label for="contactMessage" class="field-label">رسالتك</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="3"
+                  class="field-textarea"
+                  placeholder="أخبرنا بالمنتجات التي ترغب في طلبها أو الاستفسار عنها..."
+                  required
+                ></textarea>
+                <span class="field-error" id="contactMessageError" role="alert"></span>
+              </div>
+
+              <div id="contactFormStatus" class="form-status" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn-primary" style="width: 100%;">إرسال الرسالة</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       التذييل (Footer)
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand-link">
+            <span class="brand-logo-wrap">
+              <img
+                src="./assets/aistudio/Yellow_Orange_Scrapbook_Store_Logo_9e4346ec.png"
+                alt="شعار متجر كلين آند بيوتيفول"
+                class="brand-logo"
+                width="40"
+                height="40"
+                referrerpolicy="no-referrer"
+              />
+            </span>
+            <span dir="ltr">Clean &amp; Beautiful</span>
+          </a>
+          <p>
+            عناية يومية لطيفة ومنتجات أصلية للبشرة تصلك في جميع ولايات الجزائر مع الدفع عند التوصيل.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>التواصل والطلبات</h4>
+          <!-- [EDIT CONTACT INFO] حدّث رقم الواتساب ببياناتك الحقيقية -->
+          <ul class="footer-links">
+            <li>واتساب: <a href="https://wa.me/213542500170" target="_blank" rel="noopener noreferrer" dir="ltr">+213 542 500 170</a></li>
+            <li>التوصيل: جميع الولايات الـ 58، الجزائر</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>سياسات المتجر</h4>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-policy-btn" data-policy="privacy">سياسة الخصوصية</button></li>
+            <li><button type="button" class="footer-policy-btn" data-policy="terms">شروط الخدمة</button></li>
+            <li><button type="button" class="footer-policy-btn" data-policy="returns">سياسة الاسترجاع</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> متجر <span dir="ltr">Clean &amp; Beautiful</span>. جميع الحقوق محفوظة.</span>
+        <span>العملة: الدينار الجزائري (دج) · الدفع: عند التوصيل</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       درج السلة المنزلق (Slide-out Cart Drawer)
+       =================================================================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+  <aside
+    class="cart-drawer"
+    id="cartDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cartDrawerTitle"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <h2 id="cartDrawerTitle">سلة الطلبات</h2>
+      <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="إغلاق سلة التسوق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-shipping-bar" id="drawerShippingBar">
+      توصيل سريع إلى 58 ولاية (450 دج) · الدفع عند التوصيل
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="summary-row">
+        <span>المجموع الفرعي</span>
+        <span class="tabular" id="cartSubtotal">0 دج</span>
+      </div>
+      <div class="summary-row">
+        <span>التوصيل (58 ولاية)</span>
+        <span class="tabular" id="cartShipping">0 دج</span>
+      </div>
+      <div class="summary-total">
+        <span>الإجمالي (عند التوصيل)</span>
+        <span class="tabular" id="cartTotal">0 دج</span>
+      </div>
+
+      <a
+        id="whatsappCheckoutBtn"
+        href="https://wa.me/213542500170"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="checkout-btn is-disabled"
+      >
+        <span>إتمام الطلب عبر واتساب</span>
+      </a>
+      <p class="cod-note">يفتح تطبيق واتساب (‎+213 542 500 170) مع ملخص طلبك جاهزاً للإرسال.</p>
+    </div>
+  </aside>
+
+  <!-- ===================================================================
+       نافذة سياسات المتجر
+       =================================================================== -->
+  <dialog class="policy-dialog" id="policyDialog" aria-labelledby="policyDialogTitle">
+    <div class="policy-dialog-header">
+      <h3 id="policyDialogTitle">سياسة المتجر</h3>
+      <button type="button" class="icon-close-btn" id="closePolicyBtn" aria-label="إغلاق نافذة السياسة">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="policy-dialog-body" id="policyDialogBody"></div>
+  </dialog>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ===================================================================
+         [EDIT STORE CONFIGURATION]
+         حدّث رقم الواتساب (بصيغة دولية دون +) ورسوم التوصيل.
+         =================================================================== */
+      var STORE_CONFIG = {
+        brandName: 'Clean & Beautiful',
+        whatsappNumber: '213542500170', // [EDIT WHATSAPP] مثال: 213542500170
+        standardShippingFeeDzd: 450,    // [EDIT SHIPPING] رسوم التوصيل الموحدة بالدينار
+        storageKey: 'clean_beautiful_cart_v1'
+      };
+
+      /* ===================================================================
+         [EDIT PRODUCTS]
+         عدّل الأسماء، التصنيفات، الأوصاف، الأسعار بالدينار، ومسارات الصور.
+         =================================================================== */
+      var PRODUCTS = [
+        {
+          id: 'hand-soap-verbena',
+          name: 'غسول اليدين النباتي بالزيتون واللويزة',
+          meta: 'غسول يدين · 250 مل',
+          description: 'منظف نباتي لطيف بخلاصة أوراق الزيتون واللويزة المنعشة يترك يديكِ ناعمتين بعد كل غسلة.',
+          priceDzd: 1450,
+          image: './src/assets/images/product_hand_soap_1797469337793.jpg',
+          alt: 'عبوة زجاجية أنيقة لغسول اليدين النباتي بالزيتون واللويزة'
+        },
+        {
+          id: 'sanitizer-aloe-mist',
+          name: 'بخاخ معقم اليدين المرطب بالألوفيرا',
+          meta: 'معقم يدين · 100 مل',
+          description: 'رذاذ جيب سريع الجفاف بتركيبة الألوفيرا المهدئة والجليسرين لتعقيم اليدين دون التسبب بجفاف البشرة.',
+          priceDzd: 850,
+          image: './src/assets/images/product_sanitizer_mist_1797469337253.jpg',
+          alt: 'بخاخ جيب سماوي لبخاخ معقم اليدين المرطب بالألوفيرا'
+        },
+        {
+          id: 'body-wash-honey-oat',
+          name: 'جل الاستحمام الحريري بالعسل والشوفان',
+          meta: 'غسول جسم · 400 مل',
+          description: 'غسول استحمام كريمي خالٍ من السلفات يهدئ البشرة الجافة بفضل الشوفان المغذي والعسل الطبيعي.',
+          priceDzd: 2200,
+          image: './src/assets/images/product_body_wash_1797469337519.jpg',
+          alt: 'عبوة كريمية لجل الاستحمام الحريري بالعسل والشوفان'
+        },
+        {
+          id: 'face-serum-vit-c',
+          name: 'سيروم الوجه المشرق بفيتامين سي',
+          meta: 'العناية بالبشرة · 30 مل',
+          description: 'سيروم يومي خفيف يمنح البشرة إشراقة فورية ويوحد لونها بمستخلصات نباتية مضادة للأكسدة.',
+          priceDzd: 3400,
+          image: './src/assets/images/product_face_serum_1797469338062.jpg',
+          alt: 'قارورة قطارة زجاجية لسيروم الوجه المشرق بفيتامين سي'
+        },
+        {
+          id: 'barrier-repair-cream',
+          name: 'كريم السيراميد المرمم لحاجز البشرة',
+          meta: 'العناية بالبشرة · 50 مل',
+          description: 'مرطب يومي غني وخفيف على البشرة يحتوي على السيراميد والبانثينول لحفظ الترطيب طوال اليوم.',
+          priceDzd: 2950,
+          image: './src/assets/images/product_repair_cream_1797469339185.jpg',
+          alt: 'عبوة سيراميك لكريم السيراميد المرمم لحاجز البشرة'
+        },
+        {
+          id: 'discovery-gift-set',
+          name: 'مجموعة هدايا Clean & Beautiful المتكاملة',
+          meta: 'صندوق هدايا · 4 منتجات بالحجم الكامل',
+          description: 'مجموعتنا المميزة من 4 قطع (غسول اليدين، جل الاستحمام، سيروم الوجه، وبخاخ المعقم) في صندوق هدايا أنيق.',
+          priceDzd: 6800,
+          image: './src/assets/images/hero_cle_beau_collection_1797469337764.jpg',
+          alt: 'صندوق مجموعة هدايا Clean & Beautiful المتكاملة من 4 منتجات'
+        }
+      ];
+
+      /* [EDIT STORE POLICIES] عدّل نصوص السياسات التي تظهر في نافذة التذييل */
+      var POLICIES = {
+        privacy: {
+          title: 'سياسة الخصوصية',
+          html: '<p>يجمع متجر Clean &amp; Beautiful فقط الاسم ورقم الهاتف والولاية والرسالة التي تشاركها طوعاً عند تقديم طلب عبر واتساب أو إرسال استفسار.</p><p>يتم حفظ عناصر سلتك محلياً في متصفحك لتسهيل تجربة التسوق، ولا نقوم ببيع أو مشاركة بياناتك الشخصية مع أي طرف ثالث.</p>'
+        },
+        terms: {
+          title: 'شروط الخدمة',
+          html: '<p>جميع الأسعار المعروضة بالدينار الجزائري (دج) ويتم تأكيدها عبر واتساب أو مكالمة هاتفية قبل الشحن.</p><p>يتم الدفع نقداً عند الاستلام (عند التوصيل)، مع رسوم توصيل موحدة تبلغ 450 دج لجميع الولايات.</p>'
+        },
+        returns: {
+          title: 'سياسة الاسترجاع',
+          html: '<p>يمكنك فحص طردك عند وصول الموزع. في حال تلف أي عبوة أثناء النقل أو وجود خطأ في الطلب، يُرجى التواصل معنا فوراً عبر واتساب (‎+213 542 500 170) للاستبدال المجاني.</p><p>يمكن استبدال المنتجات غير المفتوحة وبختم المصنع الأصلي خلال 7 أيام من تاريخ الاستلام.</p>'
+        }
+      };
+
+      /* ===================================================================
+         دوال مساعدة نقية (مصدّرة إلى window.CleanBeauCore للاختبار)
+         =================================================================== */
+      function formatDzd(amount) {
+        var num = Number(amount) || 0;
+        return num.toLocaleString('en-US') + ' دج';
+      }
+
+      function calculateCartTotals(cartItems, config) {
+        var cfg = config || STORE_CONFIG;
+        var itemCount = 0;
+        var subtotal = 0;
+        for (var i = 0; i < cartItems.length; i++) {
+          var item = cartItems[i];
+          var qty = Math.max(0, Math.floor(Number(item.qty) || 0));
+          var price = Math.max(0, Number(item.priceDzd) || 0);
+          itemCount += qty;
+          subtotal += qty * price;
+        }
+        var shipping = itemCount > 0 ? cfg.standardShippingFeeDzd : 0;
+        var total = subtotal + shipping;
+        return {
+          itemCount: itemCount,
+          subtotal: subtotal,
+          shipping: shipping,
+          total: total
+        };
+      }
+
+      function addCartItem(cartItems, product) {
+        var next = cartItems.map(function (entry) {
+          return Object.assign({}, entry);
+        });
+        for (var i = 0; i < next.length; i++) {
+          if (next[i].id === product.id) {
+            next[i].qty += 1;
+            return next;
+          }
+        }
+        next.push({
+          id: product.id,
+          name: product.name,
+          priceDzd: product.priceDzd,
+          image: product.image,
+          qty: 1
+        });
+        return next;
+      }
+
+      function setCartItemQty(cartItems, productId, delta) {
+        var next = [];
+        for (var i = 0; i < cartItems.length; i++) {
+          var item = cartItems[i];
+          if (item.id === productId) {
+            var updatedQty = item.qty + delta;
+            if (updatedQty > 0) {
+              next.push(Object.assign({}, item, { qty: updatedQty }));
+            }
+          } else {
+            next.push(Object.assign({}, item));
+          }
+        }
+        return next;
+      }
+
+      function buildWhatsAppOrderUrl(cartItems, config) {
+        var cfg = config || STORE_CONFIG;
+        var totals = calculateCartTotals(cartItems, cfg);
+        var lines = [
+          'مرحباً ' + cfg.brandName + '!',
+          'أرغب في تأكيد الطلب التالي (الدفع عند التوصيل):',
+          ''
+        ];
+        for (var i = 0; i < cartItems.length; i++) {
+          var item = cartItems[i];
+          lines.push(
+            '- ' + item.qty + '× ' + item.name + ' (' + formatDzd(item.priceDzd * item.qty) + ')'
+          );
+        }
+        lines.push('');
+        lines.push('المجموع الفرعي: ' + formatDzd(totals.subtotal));
+        lines.push('التوصيل: ' + formatDzd(totals.shipping));
+        lines.push('الإجمالي: ' + formatDzd(totals.total));
+        lines.push('طريقة الدفع: الدفع عند الاستلام (عند التوصيل)');
+
+        return 'https://wa.me/' + cfg.whatsappNumber + '?text=' + encodeURIComponent(lines.join('\n'));
+      }
+
+      function validateContactPayload(data) {
+        var errors = {};
+        var name = String(data.name || '').trim();
+        var phone = String(data.phone || '').replace(/[\s\-().]/g, '');
+        var wilaya = String(data.wilaya || '').trim();
+        var message = String(data.message || '').trim();
+
+        if (name.length < 2) {
+          errors.name = 'يُرجى إدخال اسمك الكامل (حرفان على الأقل).';
+        }
+        if (!/^(\+?213|0)[567]\d{8}$/.test(phone) && !/^\+?\d{9,15}$/.test(phone)) {
+          errors.phone = 'أدخل رقم هاتف أو واتساب جزائري صحيح.';
+        }
+        if (!wilaya) {
+          errors.wilaya = 'يُرجى اختيار ولايتك.';
+        }
+        if (message.length < 8) {
+          errors.message = 'يُرجى كتابة رسالة قصيرة (8 أحرف على الأقل).';
+        }
+        return {
+          valid: Object.keys(errors).length === 0,
+          errors: errors
+        };
+      }
+
+      if (typeof window !== 'undefined') {
+        window.CleanBeauCore = {
+          STORE_CONFIG: STORE_CONFIG,
+          PRODUCTS: PRODUCTS,
+          formatDzd: formatDzd,
+          calculateCartTotals: calculateCartTotals,
+          addCartItem: addCartItem,
+          setCartItemQty: setCartItemQty,
+          buildWhatsAppOrderUrl: buildWhatsAppOrderUrl,
+          validateContactPayload: validateContactPayload
+        };
+      }
+
+      /* الخروج المبكر عند التشغيل في بيئة اختبار بدون DOM */
+      if (typeof document === 'undefined' || !document.getElementById('productsGrid')) {
+        return;
+      }
+
+      /* ===================================================================
+         حالة الواجهة وعناصر DOM
+         =================================================================== */
+      var cart = loadCart();
+
+      var productsGrid = document.getElementById('productsGrid');
+      var headerCartCount = document.getElementById('headerCartCount');
+      var openCartBtn = document.getElementById('openCartBtn');
+      var closeCartBtn = document.getElementById('closeCartBtn');
+      var cartDrawer = document.getElementById('cartDrawer');
+      var drawerBackdrop = document.getElementById('drawerBackdrop');
+      var drawerShippingBar = document.getElementById('drawerShippingBar');
+      var cartItemsContainer = document.getElementById('cartItemsContainer');
+      var cartSubtotalEl = document.getElementById('cartSubtotal');
+      var cartShippingEl = document.getElementById('cartShipping');
+      var cartTotalEl = document.getElementById('cartTotal');
+      var whatsappCheckoutBtn = document.getElementById('whatsappCheckoutBtn');
+      var hamburgerBtn = document.getElementById('hamburgerBtn');
+      var mobileMenu = document.getElementById('mobileMenu');
+      var contactForm = document.getElementById('contactForm');
+      var contactFormStatus = document.getElementById('contactFormStatus');
+      var policyDialog = document.getElementById('policyDialog');
+      var policyDialogTitle = document.getElementById('policyDialogTitle');
+      var policyDialogBody = document.getElementById('policyDialogBody');
+      var closePolicyBtn = document.getElementById('closePolicyBtn');
+
+      var yearEl = document.getElementById('currentYear');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      function loadCart() {
+        try {
+          var raw = localStorage.getItem(STORE_CONFIG.storageKey);
+          var parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (err) {
+          return [];
+        }
+      }
+
+      function saveCart() {
+        try {
+          localStorage.setItem(STORE_CONFIG.storageKey, JSON.stringify(cart));
+        } catch (err) {
+          /* تجاهل أخطاء سعة التخزين في التصفح الخاص */
+        }
+      }
+
+      function renderProducts() {
+        productsGrid.innerHTML = PRODUCTS.map(function (p) {
+          return (
+            '<article class="product-card">' +
+              '<div class="product-media">' +
+                '<!-- [SWAP IMAGE] استبدل مسار الصورة لمنتج ' + p.id + ' -->' +
+                '<img src="' + p.image + '" alt="' + p.alt + '" loading="lazy" referrerpolicy="no-referrer" ' +
+                  'onerror="this.outerHTML=\'<div class=img-fallback>' + p.name.replace(/'/g, '') + '</div>\'" />' +
+              '</div>' +
+              '<div class="product-body">' +
+                '<div class="product-meta">' + p.meta + '</div>' +
+                '<h3 class="product-title">' + p.name + '</h3>' +
+                '<p class="product-desc">' + p.description + '</p>' +
+                '<div class="product-footer">' +
+                  '<span class="product-price tabular">' + formatDzd(p.priceDzd) + '</span>' +
+                  '<button type="button" class="btn-add" data-add-id="' + p.id + '" aria-label="أضف ' + p.name + ' إلى السلة">أضف إلى السلة</button>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      function renderCart() {
+        var totals = calculateCartTotals(cart, STORE_CONFIG);
+        headerCartCount.textContent = String(totals.itemCount);
+
+        if (totals.itemCount === 0) {
+          drawerShippingBar.textContent = 'توصيل سريع إلى 58 ولاية (' + formatDzd(STORE_CONFIG.standardShippingFeeDzd) + ') · الدفع عند التوصيل';
+          cartItemsContainer.innerHTML =
+            '<div class="cart-empty">' +
+              '<p>سلتك فارغة حالياً. أضف أي منتج للعناية بالبشرة أو النظافة للبدء.</p>' +
+              '<button type="button" class="btn-secondary" id="emptyContinueBtn">تصفح المنتجات</button>' +
+            '</div>';
+          var emptyBtn = document.getElementById('emptyContinueBtn');
+          if (emptyBtn) {
+            emptyBtn.addEventListener('click', function () {
+              closeCartDrawer();
+              var prodSection = document.getElementById('products');
+              if (prodSection) prodSection.scrollIntoView({ behavior: 'smooth' });
+            });
+          }
+          cartSubtotalEl.textContent = formatDzd(0);
+          cartShippingEl.textContent = formatDzd(0);
+          cartTotalEl.textContent = formatDzd(0);
+          whatsappCheckoutBtn.classList.add('is-disabled');
+          whatsappCheckoutBtn.setAttribute('aria-disabled', 'true');
+          whatsappCheckoutBtn.href = 'https://wa.me/' + STORE_CONFIG.whatsappNumber;
+          return;
+        }
+
+        drawerShippingBar.textContent = 'توصيل سريع إلى جميع ولايات الجزائر (' + formatDzd(totals.shipping) + ')';
+
+        cartItemsContainer.innerHTML = cart.map(function (item) {
+          return (
+            '<div class="cart-item">' +
+              '<img src="' + item.image + '" alt="' + item.name + '" class="cart-item-img" referrerpolicy="no-referrer" />' +
+              '<div>' +
+                '<div class="cart-item-top">' +
+                  '<h3 class="cart-item-name">' + item.name + '</h3>' +
+                  '<button type="button" class="cart-remove-btn" data-remove-id="' + item.id + '" aria-label="حذف ' + item.name + '">حذف</button>' +
+                '</div>' +
+                '<div class="cart-item-bottom">' +
+                  '<div class="qty-stepper">' +
+                    '<button type="button" class="qty-btn" data-qty-id="' + item.id + '" data-delta="-1" aria-label="إنقاص كمية ' + item.name + '">−</button>' +
+                    '<span class="qty-val tabular">' + item.qty + '</span>' +
+                    '<button type="button" class="qty-btn" data-qty-id="' + item.id + '" data-delta="1" aria-label="زيادة كمية ' + item.name + '">+</button>' +
+                  '</div>' +
+                  '<strong class="tabular">' + formatDzd(item.priceDzd * item.qty) + '</strong>' +
+                '</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+
+        cartSubtotalEl.textContent = formatDzd(totals.subtotal);
+        cartShippingEl.textContent = formatDzd(totals.shipping);
+        cartTotalEl.textContent = formatDzd(totals.total);
+
+        whatsappCheckoutBtn.classList.remove('is-disabled');
+        whatsappCheckoutBtn.removeAttribute('aria-disabled');
+        whatsappCheckoutBtn.href = buildWhatsAppOrderUrl(cart, STORE_CONFIG);
+      }
+
+      function openCartDrawer() {
+        drawerBackdrop.hidden = false;
+        requestAnimationFrame(function () {
+          drawerBackdrop.classList.add('is-open');
+          cartDrawer.classList.add('is-open');
+        });
+        cartDrawer.setAttribute('aria-hidden', 'false');
+        openCartBtn.setAttribute('aria-expanded', 'true');
+        closeCartBtn.focus();
+      }
+
+      function closeCartDrawer() {
+        drawerBackdrop.classList.remove('is-open');
+        cartDrawer.classList.remove('is-open');
+        cartDrawer.setAttribute('aria-hidden', 'true');
+        openCartBtn.setAttribute('aria-expanded', 'false');
+        setTimeout(function () {
+          if (!cartDrawer.classList.contains('is-open')) {
+            drawerBackdrop.hidden = true;
+          }
+        }, 240);
+        openCartBtn.focus();
+      }
+
+      function toggleMobileMenu(forceState) {
+        var nextOpen = typeof forceState === 'boolean'
+          ? forceState
+          : !mobileMenu.classList.contains('is-open');
+        mobileMenu.classList.toggle('is-open', nextOpen);
+        mobileMenu.setAttribute('aria-hidden', String(!nextOpen));
+        hamburgerBtn.setAttribute('aria-expanded', String(nextOpen));
+      }
+
+      /* ===================================================================
+         مستمعو الأحداث (Event Listeners)
+         =================================================================== */
+      productsGrid.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-add-id]');
+        if (!btn) return;
+        var id = btn.getAttribute('data-add-id');
+        var product = PRODUCTS.find(function (p) { return p.id === id; });
+        if (!product) return;
+        cart = addCartItem(cart, product);
+        saveCart();
+        renderCart();
+        openCartDrawer();
+      });
+
+      cartItemsContainer.addEventListener('click', function (e) {
+        var qtyBtn = e.target.closest('[data-qty-id]');
+        if (qtyBtn) {
+          var id = qtyBtn.getAttribute('data-qty-id');
+          var delta = Number(qtyBtn.getAttribute('data-delta'));
+          cart = setCartItemQty(cart, id, delta);
+          saveCart();
+          renderCart();
+          return;
+        }
+        var removeBtn = e.target.closest('[data-remove-id]');
+        if (removeBtn) {
+          var remId = removeBtn.getAttribute('data-remove-id');
+          cart = cart.filter(function (item) { return item.id !== remId; });
+          saveCart();
+          renderCart();
+        }
+      });
+
+      openCartBtn.addEventListener('click', openCartDrawer);
+      closeCartBtn.addEventListener('click', closeCartDrawer);
+      drawerBackdrop.addEventListener('click', closeCartDrawer);
+
+      /* زر الهدية الأخير يضيف صندوق الهدايا ويفتح السلة */
+      var finalGiftBtn = document.getElementById('finalGiftBtn');
+      if (finalGiftBtn) {
+        finalGiftBtn.addEventListener('click', function () {
+          var giftProduct = PRODUCTS.find(function (p) { return p.id === 'discovery-gift-set'; });
+          if (giftProduct) {
+            cart = addCartItem(cart, giftProduct);
+            saveCart();
+            renderCart();
+            openCartDrawer();
+          }
+        });
+      }
+
+      /* فتح وإغلاق قائمة الجوال المرحة */
+      hamburgerBtn.addEventListener('click', function () {
+        toggleMobileMenu();
+      });
+
+      mobileMenu.addEventListener('click', function (e) {
+        if (e.target.closest('a')) {
+          toggleMobileMenu(false);
+        }
+      });
+
+      /* زر Escape يغلق السلة أو قائمة الجوال */
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (cartDrawer.classList.contains('is-open')) closeCartDrawer();
+          if (mobileMenu.classList.contains('is-open')) toggleMobileMenu(false);
+        }
+      });
+
+      /* التحقق من نموذج التواصل */
+      function setFieldError(inputId, errorId, message) {
+        var inputEl = document.getElementById(inputId);
+        var errorEl = document.getElementById(errorId);
+        if (!inputEl || !errorEl) return;
+        inputEl.setAttribute('aria-invalid', message ? 'true' : 'false');
+        errorEl.textContent = message || '';
+      }
+
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var payload = {
+          name: document.getElementById('contactName').value,
+          phone: document.getElementById('contactPhone').value,
+          wilaya: document.getElementById('contactWilaya').value,
+          message: document.getElementById('contactMessage').value
+        };
+
+        var result = validateContactPayload(payload);
+        setFieldError('contactName', 'contactNameError', result.errors.name);
+        setFieldError('contactPhone', 'contactPhoneError', result.errors.phone);
+        setFieldError('contactWilaya', 'contactWilayaError', result.errors.wilaya);
+        setFieldError('contactMessage', 'contactMessageError', result.errors.message);
+
+        if (!result.valid) {
+          contactFormStatus.className = 'form-status is-error';
+          contactFormStatus.textContent = 'يُرجى تصحيح الحقول المحددة قبل الإرسال.';
+          return;
+        }
+
+        var waUrl = 'https://wa.me/' + STORE_CONFIG.whatsappNumber + '?text=' + encodeURIComponent(
+          'استفسار من ' + payload.name.trim() + ' (' + payload.wilaya + '، ' + payload.phone.trim() + '):\n' + payload.message.trim()
+        );
+
+        contactFormStatus.className = 'form-status is-success';
+        contactFormStatus.innerHTML =
+          'شكراً لك، ' + payload.name.trim().replace(/</g, '&lt;') + '! رسالتك جاهزة — ' +
+          '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">تابع مباشرة عبر واتساب</a>.';
+        contactForm.reset();
+      });
+
+      /* نافذة سياسات التذييل */
+      document.querySelectorAll('[data-policy]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-policy');
+          var policy = POLICIES[key];
+          if (!policy) return;
+          policyDialogTitle.textContent = policy.title;
+          policyDialogBody.innerHTML = policy.html;
+          if (typeof policyDialog.showModal === 'function') {
+            policyDialog.showModal();
+          } else {
+            policyDialog.setAttribute('open', 'open');
+          }
+        });
+      });
+
+      closePolicyBtn.addEventListener('click', function () {
+        if (typeof policyDialog.close === 'function') {
+          policyDialog.close();
+        } else {
+          policyDialog.removeAttribute('open');
+        }
+      });
+
+      policyDialog.addEventListener('click', function (e) {
+        if (e.target === policyDialog && typeof policyDialog.close === 'function') {
+          policyDialog.close();
+        }
+      });
+
+      /* العرض الأولي */
+      renderProducts();
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
